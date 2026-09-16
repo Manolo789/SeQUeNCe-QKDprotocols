@@ -40,7 +40,7 @@ from typing import TYPE_CHECKING
 
 if TYPE_CHECKING:
     pass
-
+import math
 import numpy as np
 
 from .light_source import LightSource
@@ -55,7 +55,7 @@ class COWLightSource(LightSource):
 
     Attributes:
         extinction_ratio (float): intensity modulator extinction ratio
-            (linear, not dB).  Default 0 means perfect extinction (no
+            (linear, not dB).  Default math.inf means perfect extinction (no
             leakage in vacuum slots).
             Typical value: 100–1000 (20–30 dB).
             Set to e.g. 100 for ER = 20 dB, or 1000 for ER = 30 dB.
@@ -71,7 +71,7 @@ class COWLightSource(LightSource):
         mean_photon_num: float = 0.5,
         encoding_type: dict = None,
         phase_error: float = 0,
-        extinction_ratio: float = 0,
+        extinction_ratio: float = math.inf,
     ) -> None:
         """Construct a COWLightSource.
 
@@ -89,7 +89,7 @@ class COWLightSource(LightSource):
             phase_error (float): probability of a π phase flip per pulse
                 (default 0).
             extinction_ratio (float): IM extinction ratio (linear).
-                0 = perfect extinction.  100 = 20 dB.  1000 = 30 dB.
+                math.inf = perfect extinction.  100 = 20 dB.  1000 = 30 dB.
         """
         if encoding_type is None:
             encoding_type = time_bin_cow
@@ -125,7 +125,7 @@ class COWLightSource(LightSource):
         rng    = self.get_generator()
         
         # Compute leakage mean photon number
-        mu_leak = 0.0
+        mu_leak = math.nan
         if self.extinction_ratio > 0:
             mu_leak = self.mean_photon_num / self.extinction_ratio
 
