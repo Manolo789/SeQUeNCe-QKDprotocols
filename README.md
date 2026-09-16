@@ -70,6 +70,9 @@ cd ..
 python3 QKD_Extension.py
 ```
 
+## SeQUeNCe-QKDprotocols documentation
+The extension documentation is located in the [documentation](./documentation) folder.
+
 ## Contributions
 - The meteorological data used in `sensores/estação-solar-usp_Tabela01.dat` were provided by ([Prof. Dr. André Luiz Veiga Gimenes](https://www.linkedin.com/in/andr%C3%A9-gimenes-87044517)).
 
