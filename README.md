@@ -83,6 +83,7 @@ If you have questions, please contact Emanuel at [em7411081@gmail.com](mailto:em
 ## Papers that Used and/or Extended `SeQUeNCe-QKDprotocols`
 | Year | Authors | Title | Venue | Code |
 |------|---------|-------|-------|------|
-| 2026 |  CABRERA, Emanuel M. et al | [Protocolos de Comunicação Quântica: Estudo de Caso Prévio para Implementação de Enlace Experimental.](https://doi.org/10.5753/wqunets.2026.23453) | III WQuNets (SBRC 2026) | [GitHub](https://github.com/Manolo789/SeQUeNCe-QKDprotocols/releases/tag/v0.1) |
+| 2026 |  CABRERA, Emanuel M. et al | [Simulação e testes para análise do desempenho de protocolos de comunicação em redes quânticas](https://repositorio.usp.br/item/003335559) | 34º SIICUSP (2026) | [v0.875.1](https://github.com/Manolo789/SeQUeNCe-QKDprotocols/releases/tag/v0.875.1) |
+| 2026 |  CABRERA, Emanuel M. et al | [Protocolos de Comunicação Quântica: Estudo de Caso Prévio para Implementação de Enlace Experimental.](https://doi.org/10.5753/wqunets.2026.23453) | III WQuNets (SBRC 2026) | [v0.1](https://github.com/Manolo789/SeQUeNCe-QKDprotocols/releases/tag/v0.1) |
 
 
